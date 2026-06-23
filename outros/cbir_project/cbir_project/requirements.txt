@@ -1,0 +1,25 @@
+# Dependências do Sistema CBIR - Tobacco-800
+# Instale com: pip install -r requirements.txt
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Visão Computacional
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0  # Necessário para Selective Search
+
+# Busca por Similaridade
+faiss-cpu>=1.7.4
+
+# Processamento de Dados
+numpy>=1.24.0
+Pillow>=10.0.0
+scikit-learn>=1.3.0
+
+# Visualização
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilitários
+tqdm>=4.65.0

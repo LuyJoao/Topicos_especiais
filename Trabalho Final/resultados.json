@@ -1,0 +1,1344 @@
+{
+  "paginas": [
+    {
+      "id": "A",
+      "titulo": "Portal de Robotica",
+      "texto": "portal com noticias e cursos sobre robotica industrial robotica educacional e robotica de pesquisa",
+      "links": [
+        "B",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "id": "B",
+      "titulo": "Robotica Industrial",
+      "texto": "robos industriais automacao de fabricas bracos roboticos para linhas de montagem e manufatura",
+      "links": [
+        "J"
+      ]
+    },
+    {
+      "id": "C",
+      "titulo": "Robotica Educacional",
+      "texto": "kits de robotica educacional para escolas com sensores motores e programacao para iniciantes",
+      "links": [
+        "I"
+      ]
+    },
+    {
+      "id": "D",
+      "titulo": "Proteses e Exoesqueletos Roboticos",
+      "texto": "proteses roboticas e exoesqueletos com sensores e atuadores para reabilitacao e auxilio de pessoas com deficiencia",
+      "links": [
+        "E",
+        "G"
+      ]
+    },
+    {
+      "id": "E",
+      "titulo": "Sensores e Atuadores para Robos",
+      "texto": "sensores e atuadores para robos como servo motores potenciometros e sensores de distancia",
+      "links": [
+        "D"
+      ]
+    },
+    {
+      "id": "F",
+      "titulo": "Drones e VANTs",
+      "texto": "drones e veiculos aereos nao tripulados para inspecao agricultura e mapeamento aereo",
+      "links": [
+        "G"
+      ]
+    },
+    {
+      "id": "G",
+      "titulo": "Inteligencia Artificial em Robotica",
+      "texto": "inteligencia artificial visao computacional e aprendizado de maquina aplicados a robos autonomos",
+      "links": [
+        "F",
+        "H"
+      ]
+    },
+    {
+      "id": "H",
+      "titulo": "Robos Moveis Autonomos",
+      "texto": "robos moveis autonomos navegacao localizacao e mapeamento para veiculos e robos de servico",
+      "links": [
+        "G"
+      ]
+    },
+    {
+      "id": "I",
+      "titulo": "Competicoes de Robotica",
+      "texto": "competicoes de robotica como robocup e olimpiada brasileira de robotica para estudantes",
+      "links": [
+        "C"
+      ]
+    },
+    {
+      "id": "J",
+      "titulo": "Programacao de Robos com ROS",
+      "texto": "programacao de robos usando ROS robot operating system simulacao e controle de robos industriais",
+      "links": [
+        "B",
+        "H"
+      ]
+    },
+    {
+      "id": "K",
+      "titulo": "Pagina Spam de Robotica",
+      "texto": "robo barato robo gratis promocao comprar robo agora sensores atuadores robo industrial robo robo robo melhor robo",
+      "links": [
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "origem": "A",
+      "destino": "B"
+    },
+    {
+      "origem": "A",
+      "destino": "C"
+    },
+    {
+      "origem": "A",
+      "destino": "D"
+    },
+    {
+      "origem": "A",
+      "destino": "G"
+    },
+    {
+      "origem": "B",
+      "destino": "J"
+    },
+    {
+      "origem": "C",
+      "destino": "I"
+    },
+    {
+      "origem": "D",
+      "destino": "E"
+    },
+    {
+      "origem": "D",
+      "destino": "G"
+    },
+    {
+      "origem": "G",
+      "destino": "F"
+    },
+    {
+      "origem": "G",
+      "destino": "H"
+    },
+    {
+      "origem": "J",
+      "destino": "B"
+    },
+    {
+      "origem": "J",
+      "destino": "H"
+    },
+    {
+      "origem": "I",
+      "destino": "C"
+    },
+    {
+      "origem": "E",
+      "destino": "D"
+    },
+    {
+      "origem": "F",
+      "destino": "G"
+    },
+    {
+      "origem": "H",
+      "destino": "G"
+    },
+    {
+      "origem": "K",
+      "destino": "B"
+    },
+    {
+      "origem": "K",
+      "destino": "C"
+    }
+  ],
+  "links_recebidos": [
+    {
+      "id": "G",
+      "titulo": "Inteligencia Artificial em Robotica",
+      "links_recebidos": 4
+    },
+    {
+      "id": "C",
+      "titulo": "Robotica Educacional",
+      "links_recebidos": 3
+    },
+    {
+      "id": "B",
+      "titulo": "Robotica Industrial",
+      "links_recebidos": 3
+    },
+    {
+      "id": "H",
+      "titulo": "Robos Moveis Autonomos",
+      "links_recebidos": 2
+    },
+    {
+      "id": "D",
+      "titulo": "Proteses e Exoesqueletos Roboticos",
+      "links_recebidos": 2
+    },
+    {
+      "id": "I",
+      "titulo": "Competicoes de Robotica",
+      "links_recebidos": 1
+    },
+    {
+      "id": "J",
+      "titulo": "Programacao de Robos com ROS",
+      "links_recebidos": 1
+    },
+    {
+      "id": "F",
+      "titulo": "Drones e VANTs",
+      "links_recebidos": 1
+    },
+    {
+      "id": "E",
+      "titulo": "Sensores e Atuadores para Robos",
+      "links_recebidos": 1
+    },
+    {
+      "id": "A",
+      "titulo": "Portal de Robotica",
+      "links_recebidos": 0
+    },
+    {
+      "id": "K",
+      "titulo": "Pagina Spam de Robotica",
+      "links_recebidos": 0
+    }
+  ],
+  "pagerank": [
+    {
+      "posicao_pagerank": 1,
+      "id": "G",
+      "titulo": "Inteligencia Artificial em Robotica",
+      "pagerank": 0.2770290034103283
+    },
+    {
+      "posicao_pagerank": 2,
+      "id": "H",
+      "titulo": "Robos Moveis Autonomos",
+      "pagerank": 0.1530760182201083
+    },
+    {
+      "posicao_pagerank": 3,
+      "id": "F",
+      "titulo": "Drones e VANTs",
+      "pagerank": 0.13137425252005241
+    },
+    {
+      "posicao_pagerank": 4,
+      "id": "C",
+      "titulo": "Robotica Educacional",
+      "pagerank": 0.12223404812463655
+    },
+    {
+      "posicao_pagerank": 5,
+      "id": "I",
+      "titulo": "Competicoes de Robotica",
+      "pagerank": 0.11753867914809071
+    },
+    {
+      "posicao_pagerank": 6,
+      "id": "J",
+      "titulo": "Programacao de Robos com ROS",
+      "pagerank": 0.0510629781177811
+    },
+    {
+      "posicao_pagerank": 7,
+      "id": "B",
+      "titulo": "Robotica Industrial",
+      "pagerank": 0.04403131115460138
+    },
+    {
+      "posicao_pagerank": 8,
+      "id": "D",
+      "titulo": "Proteses e Exoesqueletos Roboticos",
+      "pagerank": 0.04403131115460138
+    },
+    {
+      "posicao_pagerank": 9,
+      "id": "E",
+      "titulo": "Sensores e Atuadores para Robos",
+      "pagerank": 0.03234967087707237
+    },
+    {
+      "posicao_pagerank": 10,
+      "id": "A",
+      "titulo": "Portal de Robotica",
+      "pagerank": 0.01363636363636364
+    },
+    {
+      "posicao_pagerank": 11,
+      "id": "K",
+      "titulo": "Pagina Spam de Robotica",
+      "pagerank": 0.01363636363636364
+    }
+  ],
+  "authorities": [
+    {
+      "posicao_authority": 1,
+      "id": "B",
+      "titulo": "Robotica Industrial",
+      "authority": 0.24931555301305722
+    },
+    {
+      "posicao_authority": 2,
+      "id": "G",
+      "titulo": "Inteligencia Artificial em Robotica",
+      "authority": 0.24885952651069035
+    },
+    {
+      "posicao_authority": 3,
+      "id": "C",
+      "titulo": "Robotica Educacional",
+      "authority": 0.23988598877591216
+    },
+    {
+      "posicao_authority": 4,
+      "id": "D",
+      "titulo": "Proteses e Exoesqueletos Roboticos",
+      "authority": 0.15498622809539406
+    },
+    {
+      "posicao_authority": 5,
+      "id": "H",
+      "titulo": "Robos Moveis Autonomos",
+      "authority": 0.05433416214879876
+    },
+    {
+      "posicao_authority": 6,
+      "id": "E",
+      "titulo": "Sensores e Atuadores para Robos",
+      "authority": 0.04318897721900243
+    },
+    {
+      "posicao_authority": 7,
+      "id": "F",
+      "titulo": "Drones e VANTs",
+      "authority": 0.009429564237145046
+    },
+    {
+      "posicao_authority": 8,
+      "id": "A",
+      "titulo": "Portal de Robotica",
+      "authority": 0.0
+    },
+    {
+      "posicao_authority": 9,
+      "id": "I",
+      "titulo": "Competicoes de Robotica",
+      "authority": 0.0
+    },
+    {
+      "posicao_authority": 10,
+      "id": "J",
+      "titulo": "Programacao de Robos com ROS",
+      "authority": 0.0
+    },
+    {
+      "posicao_authority": 11,
+      "id": "K",
+      "titulo": "Pagina Spam de Robotica",
+      "authority": 0.0
+    }
+  ],
+  "hubs": [
+    {
+      "posicao_hub": 1,
+      "id": "A",
+      "titulo": "Portal de Robotica",
+      "hub": 0.30434743259447705
+    },
+    {
+      "posicao_hub": 2,
+      "id": "K",
+      "titulo": "Pagina Spam de Robotica",
+      "hub": 0.16671819495534307
+    },
+    {
+      "posicao_hub": 3,
+      "id": "J",
+      "titulo": "Programacao de Robos com ROS",
+      "hub": 0.10348277363428003
+    },
+    {
+      "posicao_hub": 4,
+      "id": "D",
+      "titulo": "Proteses e Exoesqueletos Roboticos",
+      "hub": 0.09952912086738036
+    },
+    {
+      "posicao_hub": 5,
+      "id": "F",
+      "titulo": "Drones e VANTs",
+      "hub": 0.08481046667510554
+    },
+    {
+      "posicao_hub": 6,
+      "id": "H",
+      "titulo": "Robos Moveis Autonomos",
+      "hub": 0.08481046667510554
+    },
+    {
+      "posicao_hub": 7,
+      "id": "I",
+      "titulo": "Competicoes de Robotica",
+      "hub": 0.08175231602407747
+    },
+    {
+      "posicao_hub": 8,
+      "id": "E",
+      "titulo": "Sensores e Atuadores para Robos",
+      "hub": 0.052818770964028476
+    },
+    {
+      "posicao_hub": 9,
+      "id": "G",
+      "titulo": "Inteligencia Artificial em Robotica",
+      "hub": 0.02173045761020256
+    },
+    {
+      "posicao_hub": 10,
+      "id": "C",
+      "titulo": "Robotica Educacional",
+      "hub": 0.0
+    },
+    {
+      "posicao_hub": 11,
+      "id": "B",
+      "titulo": "Robotica Industrial",
+      "hub": 0.0
+    }
+  ],
+  "taxa_repeticao": [
+    {
+      "id": "A",
+      "taxa_repeticao": 0.21428571428571427
+    },
+    {
+      "id": "B",
+      "taxa_repeticao": 0.15384615384615385
+    },
+    {
+      "id": "C",
+      "taxa_repeticao": 0.15384615384615385
+    },
+    {
+      "id": "D",
+      "taxa_repeticao": 0.1875
+    },
+    {
+      "id": "E",
+      "taxa_repeticao": 0.15384615384615385
+    },
+    {
+      "id": "F",
+      "taxa_repeticao": 0.16666666666666666
+    },
+    {
+      "id": "G",
+      "taxa_repeticao": 0.08333333333333333
+    },
+    {
+      "id": "H",
+      "taxa_repeticao": 0.15384615384615385
+    },
+    {
+      "id": "I",
+      "taxa_repeticao": 0.16666666666666666
+    },
+    {
+      "id": "J",
+      "taxa_repeticao": 0.14285714285714285
+    },
+    {
+      "id": "K",
+      "taxa_repeticao": 0.47058823529411764
+    }
+  ],
+  "consultas": [
+    {
+      "consulta": "robos industriais para automacao de fabricas",
+      "relevantes": [
+        "B",
+        "J"
+      ],
+      "ranking_texto": [
+        {
+          "posicao_texto": 1,
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "score_texto": 0.6556815606785449,
+          "relevante": true
+        },
+        {
+          "posicao_texto": 2,
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "score_texto": 0.297589994026346,
+          "relevante": true
+        },
+        {
+          "posicao_texto": 3,
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "score_texto": 0.2185286507095034,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 4,
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "score_texto": 0.15421957830273803,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 5,
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "score_texto": 0.12938496536081107,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 6,
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "score_texto": 0.1088181432777571,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 7,
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "score_texto": 0.10120560647073515,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 8,
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "score_texto": 0.0703785318239357,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 9,
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "score_texto": 0.04568720832321003,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 10,
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "score_texto": 0.02722396087807536,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 11,
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "score_texto": 0.0,
+          "relevante": false
+        }
+      ],
+      "ranking_antes": [
+        {
+          "posicao_antes": 1,
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "score_texto_norm": 1.0,
+          "pagerank_norm": 0.1589411599961009,
+          "authority_norm": 1.0,
+          "score_final": 0.7897352899990252,
+          "relevante": true
+        },
+        {
+          "posicao_antes": 2,
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "score_texto_norm": 0.15435176546066134,
+          "pagerank_norm": 1.0,
+          "authority_norm": 0.9981708862649937,
+          "score_final": 0.49233669221614584,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 3,
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "score_texto_norm": 0.19732896747456877,
+          "pagerank_norm": 0.4412319526832596,
+          "authority_norm": 0.9621781949694441,
+          "score_final": 0.3730320979009728,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 4,
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "score_texto_norm": 0.33328472815882565,
+          "pagerank_norm": 0.552563148030302,
+          "authority_norm": 0.21793330376766812,
+          "score_final": 0.3708016194680211,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 5,
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "score_texto_norm": 0.4538636006758817,
+          "pagerank_norm": 0.1843235816076193,
+          "authority_norm": 0.0,
+          "score_final": 0.3183990558074339,
+          "relevante": true
+        },
+        {
+          "posicao_antes": 6,
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "score_texto_norm": 0.16596187814881436,
+          "pagerank_norm": 0.424282936808589,
+          "authority_norm": 0.0,
+          "score_final": 0.20564786109143585,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 7,
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "score_texto_norm": 0.10733645117471827,
+          "pagerank_norm": 0.1589411599961009,
+          "authority_norm": 0.6216468496342749,
+          "score_final": 0.19738418814899739,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 8,
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "score_texto_norm": 0.23520499515518004,
+          "pagerank_norm": 0.11677358860926507,
+          "authority_norm": 0.17323017636505222,
+          "score_final": 0.1963009207001821,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 9,
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "score_texto_norm": 0.06967895860290738,
+          "pagerank_norm": 0.47422562584706773,
+          "authority_norm": 0.03782180503055579,
+          "score_final": 0.16603705237809474,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 10,
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "score_texto_norm": 0.04152009528817939,
+          "pagerank_norm": 0.04922359561091083,
+          "authority_norm": 0.0,
+          "score_final": 0.03721795607563534,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 11,
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "score_texto_norm": 0.0,
+          "pagerank_norm": 0.04922359561091083,
+          "authority_norm": 0.0,
+          "score_final": 0.012305898902727708,
+          "relevante": false
+        }
+      ],
+      "ranking_depois": [
+        {
+          "posicao_depois": 1,
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "score_final": 0.7897352899990252,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 1,
+          "score_final_melhorado": 0.908195583498879,
+          "relevante": true
+        },
+        {
+          "posicao_depois": 2,
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "score_final": 0.49233669221614584,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.49233669221614584,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 3,
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "score_final": 0.3730320979009728,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.3730320979009728,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 4,
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "score_final": 0.3708016194680211,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.3708016194680211,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 5,
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "score_final": 0.3183990558074339,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.3183990558074339,
+          "relevante": true
+        },
+        {
+          "posicao_depois": 6,
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "score_final": 0.20564786109143585,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.20564786109143585,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 7,
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "score_final": 0.19738418814899739,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.19738418814899739,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 8,
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "score_final": 0.1963009207001821,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.1963009207001821,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 9,
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "score_final": 0.16603705237809474,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.16603705237809474,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 10,
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "score_final": 0.03721795607563534,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.03721795607563534,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 11,
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "score_final": 0.012305898902727708,
+          "spam_suspeito": 1,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.003691769670818313,
+          "relevante": false
+        }
+      ],
+      "comparacao": [
+        {
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "posicao_antes": 1,
+          "posicao_depois": 1,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 1,
+          "mudanca": 0
+        },
+        {
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "posicao_antes": 2,
+          "posicao_depois": 2,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "posicao_antes": 3,
+          "posicao_depois": 3,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "posicao_antes": 4,
+          "posicao_depois": 4,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "posicao_antes": 5,
+          "posicao_depois": 5,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "posicao_antes": 6,
+          "posicao_depois": 6,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "posicao_antes": 7,
+          "posicao_depois": 7,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "posicao_antes": 8,
+          "posicao_depois": 8,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "posicao_antes": 9,
+          "posicao_depois": 9,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "posicao_antes": 10,
+          "posicao_depois": 10,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "posicao_antes": 11,
+          "posicao_depois": 11,
+          "spam_suspeito": 1,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        }
+      ],
+      "precision": {
+        "top3_texto": [
+          "B",
+          "J",
+          "H"
+        ],
+        "p3_texto": 0.6666666666666666,
+        "top3_antes": [
+          "B",
+          "G",
+          "C"
+        ],
+        "p3_antes": 0.3333333333333333,
+        "top3_depois": [
+          "B",
+          "G",
+          "C"
+        ],
+        "p3_depois": 0.3333333333333333
+      }
+    },
+    {
+      "consulta": "sensores e atuadores para robos",
+      "relevantes": [
+        "D",
+        "E"
+      ],
+      "ranking_texto": [
+        {
+          "posicao_texto": 1,
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "score_texto": 0.5908720442842081,
+          "relevante": true
+        },
+        {
+          "posicao_texto": 2,
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "score_texto": 0.3032138948422142,
+          "relevante": true
+        },
+        {
+          "posicao_texto": 3,
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "score_texto": 0.27163738049684644,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 4,
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "score_texto": 0.265282954957619,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 5,
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "score_texto": 0.17614920013962587,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 6,
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "score_texto": 0.16120542655242326,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 7,
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "score_texto": 0.0999003221146942,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 8,
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "score_texto": 0.09376558268805124,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 9,
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "score_texto": 0.06708864795256778,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 10,
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "score_texto": 0.066157225462085,
+          "relevante": false
+        },
+        {
+          "posicao_texto": 11,
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "score_texto": 0.0,
+          "relevante": false
+        }
+      ],
+      "ranking_antes": [
+        {
+          "posicao_antes": 1,
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "score_texto_norm": 1.0,
+          "pagerank_norm": 0.11677358860926507,
+          "authority_norm": 0.17323017636505222,
+          "score_final": 0.655177923607074,
+          "relevante": true
+        },
+        {
+          "posicao_antes": 2,
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "score_texto_norm": 0.4489685330755274,
+          "pagerank_norm": 0.4412319526832596,
+          "authority_norm": 0.9621781949694441,
+          "score_final": 0.524015837261548,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 3,
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "score_texto_norm": 0.16907268347026816,
+          "pagerank_norm": 1.0,
+          "authority_norm": 0.9981708862649937,
+          "score_final": 0.5011692430219099,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 4,
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "score_texto_norm": 0.45972285053003703,
+          "pagerank_norm": 0.552563148030302,
+          "authority_norm": 0.21793330376766812,
+          "score_final": 0.446664492890748,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 5,
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "score_texto_norm": 0.5131633790688683,
+          "pagerank_norm": 0.1589411599961009,
+          "authority_norm": 0.6216468496342749,
+          "score_final": 0.44088034488548744,
+          "relevante": true
+        },
+        {
+          "posicao_antes": 6,
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "score_texto_norm": 0.2728262880463571,
+          "pagerank_norm": 0.1589411599961009,
+          "authority_norm": 1.0,
+          "score_final": 0.35343106282683945,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 7,
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "score_texto_norm": 0.2981173366443759,
+          "pagerank_norm": 0.1843235816076193,
+          "authority_norm": 0.0,
+          "score_final": 0.22495129738853037,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 8,
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "score_texto_norm": 0.11354175341607173,
+          "pagerank_norm": 0.47422562584706773,
+          "authority_norm": 0.03782180503055579,
+          "score_final": 0.19235472926599334,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 9,
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "score_texto_norm": 0.11196540114235548,
+          "pagerank_norm": 0.424282936808589,
+          "authority_norm": 0.0,
+          "score_final": 0.17324997488756053,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 10,
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "score_texto_norm": 0.15869016582370277,
+          "pagerank_norm": 0.04922359561091083,
+          "authority_norm": 0.0,
+          "score_final": 0.10751999839694937,
+          "relevante": false
+        },
+        {
+          "posicao_antes": 11,
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "score_texto_norm": 0.0,
+          "pagerank_norm": 0.04922359561091083,
+          "authority_norm": 0.0,
+          "score_final": 0.012305898902727708,
+          "relevante": false
+        }
+      ],
+      "ranking_depois": [
+        {
+          "posicao_depois": 1,
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "score_final": 0.655177923607074,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 1,
+          "score_final_melhorado": 0.7534546121481351,
+          "relevante": true
+        },
+        {
+          "posicao_depois": 2,
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "score_final": 0.524015837261548,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.524015837261548,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 3,
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "score_final": 0.44088034488548744,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 1,
+          "score_final_melhorado": 0.5070123966183105,
+          "relevante": true
+        },
+        {
+          "posicao_depois": 4,
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "score_final": 0.5011692430219099,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.5011692430219099,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 5,
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "score_final": 0.446664492890748,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.446664492890748,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 6,
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "score_final": 0.35343106282683945,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.35343106282683945,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 7,
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "score_final": 0.22495129738853037,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.22495129738853037,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 8,
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "score_final": 0.19235472926599334,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.19235472926599334,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 9,
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "score_final": 0.17324997488756053,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.17324997488756053,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 10,
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "score_final": 0.10751999839694937,
+          "spam_suspeito": 1,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.03225599951908482,
+          "relevante": false
+        },
+        {
+          "posicao_depois": 11,
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "score_final": 0.012305898902727708,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "score_final_melhorado": 0.012305898902727708,
+          "relevante": false
+        }
+      ],
+      "comparacao": [
+        {
+          "id": "E",
+          "titulo": "Sensores e Atuadores para Robos",
+          "posicao_antes": 1,
+          "posicao_depois": 1,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 1,
+          "mudanca": 0
+        },
+        {
+          "id": "C",
+          "titulo": "Robotica Educacional",
+          "posicao_antes": 2,
+          "posicao_depois": 2,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "D",
+          "titulo": "Proteses e Exoesqueletos Roboticos",
+          "posicao_antes": 5,
+          "posicao_depois": 3,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 1,
+          "mudanca": 2
+        },
+        {
+          "id": "G",
+          "titulo": "Inteligencia Artificial em Robotica",
+          "posicao_antes": 3,
+          "posicao_depois": 4,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": -1
+        },
+        {
+          "id": "H",
+          "titulo": "Robos Moveis Autonomos",
+          "posicao_antes": 4,
+          "posicao_depois": 5,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": -1
+        },
+        {
+          "id": "B",
+          "titulo": "Robotica Industrial",
+          "posicao_antes": 6,
+          "posicao_depois": 6,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "J",
+          "titulo": "Programacao de Robos com ROS",
+          "posicao_antes": 7,
+          "posicao_depois": 7,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "F",
+          "titulo": "Drones e VANTs",
+          "posicao_antes": 8,
+          "posicao_depois": 8,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "I",
+          "titulo": "Competicoes de Robotica",
+          "posicao_antes": 9,
+          "posicao_depois": 9,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "K",
+          "titulo": "Pagina Spam de Robotica",
+          "posicao_antes": 10,
+          "posicao_depois": 10,
+          "spam_suspeito": 1,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        },
+        {
+          "id": "A",
+          "titulo": "Portal de Robotica",
+          "posicao_antes": 11,
+          "posicao_depois": 11,
+          "spam_suspeito": 0,
+          "pouco_linkada_relevante": 0,
+          "mudanca": 0
+        }
+      ],
+      "precision": {
+        "top3_texto": [
+          "E",
+          "D",
+          "H"
+        ],
+        "p3_texto": 0.6666666666666666,
+        "top3_antes": [
+          "E",
+          "C",
+          "G"
+        ],
+        "p3_antes": 0.3333333333333333,
+        "top3_depois": [
+          "E",
+          "C",
+          "D"
+        ],
+        "p3_depois": 0.6666666666666666
+      }
+    }
+  ]
+}
