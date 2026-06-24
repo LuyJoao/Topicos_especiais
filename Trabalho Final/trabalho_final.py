@@ -1,11 +1,3 @@
-# mini_buscador_robotica.py
-# Trabalho Final - Sistema Simples de Busca na Web
-# Tema: Robotica
-# Baseado no exemplo de aula (mini_buscador_web_aula_atualizado.py), adaptado para
-# uma mini-web de 11 paginas sobre robotica, com 2 consultas e uma logica propria
-# de melhoria de ranking (deteccao automatica de keyword stuffing + bonus para
-# pagina relevante pouco linkada).
-
 import warnings
 warnings.filterwarnings("ignore")
 
@@ -15,11 +7,6 @@ import matplotlib.pyplot as plt
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
-
-
-# ---------------------------------------------------------------------------
-# 1) MINI-WEB: paginas sobre robotica (id, titulo, texto, links)
-# ---------------------------------------------------------------------------
 
 docs = [
     {
@@ -95,11 +82,6 @@ df_paginas = pd.DataFrame(docs)
 print("\n1) paginas da mini-web de robotica")
 print(df_paginas[["id", "titulo", "texto", "links"]].to_string(index=False))
 
-
-# ---------------------------------------------------------------------------
-# 2) CONSULTAS (>= 2 exigidas no trabalho)
-# ---------------------------------------------------------------------------
-
 consultas = [
     {
         "texto": "robos industriais para automacao de fabricas",
@@ -115,11 +97,6 @@ print("\n2) consultas utilizadas")
 for c in consultas:
     print(f"- '{c['texto']}'  | relevantes: {sorted(c['relevantes'])}")
 
-
-# ---------------------------------------------------------------------------
-# 3) INDICE INVERTIDO (apoio didatico)
-# ---------------------------------------------------------------------------
-
 indice = {}
 for doc in docs:
     for palavra in doc["texto"].lower().split():
@@ -129,10 +106,6 @@ print("\n3) exemplo de indice invertido")
 for palavra in ["robos", "robotica", "sensores", "atuadores", "industrial", "robo"]:
     print(f"{palavra}: {sorted(indice.get(palavra, []))}")
 
-
-# ---------------------------------------------------------------------------
-# 4) GRAFO DA MINI-WEB (links) + FIGURA
-# ---------------------------------------------------------------------------
 
 G = nx.DiGraph()
 for doc in docs:
@@ -183,11 +156,6 @@ plt.savefig("grafo_links_robotica.png", dpi=200, bbox_inches="tight")
 plt.close()
 print("\n[figura salva em grafo_links_robotica.png]")
 
-
-# ---------------------------------------------------------------------------
-# 5) PAGERANK E HITS (calculados uma vez, usados para todas as consultas)
-# ---------------------------------------------------------------------------
-
 pagerank = nx.pagerank(G, alpha=0.85)
 df_pr = pd.DataFrame({"id": list(pagerank.keys()), "pagerank": list(pagerank.values())})
 df_pr = df_pr.merge(df_paginas[["id", "titulo"]], on="id")
@@ -217,28 +185,6 @@ print(ranking_authorities[["posicao_authority", "id", "titulo", "authority"]].ro
 print("\n5.2) hits - ranking de hubs")
 print(ranking_hubs[["posicao_hub", "id", "titulo", "hub"]].round(6).to_string(index=False))
 
-
-# ---------------------------------------------------------------------------
-# 6) LOGICA PROPRIA DE MELHORIA DO RANKING
-# ---------------------------------------------------------------------------
-# Problema percebido: a pagina K ("Pagina Spam de Robotica") repete a mesma
-# palavra ("robo") varias vezes dentro do texto so para tentar "casar" com
-# qualquer consulta sobre robotica (keyword stuffing), mas e uma pagina pouco
-# confiavel do ponto de vista da estrutura de links (poucos links recebidos,
-# authority baixa).
-#
-# Regra 1 - anti-spam automatico (em vez de marcar a pagina "na mao" como no
-# exemplo de aula, aqui a suspeita e calculada a partir do proprio texto):
-#   taxa_repeticao = frequencia da palavra mais repetida / total de palavras
-#   se taxa_repeticao > LIMIAR_REPETICAO  E  authority_norm < LIMIAR_AUTHORITY
-#   -> pagina e marcada como suspeita de spam e perde 70% do score final.
-#
-# Regra 2 - bonus para pagina relevante mas pouco linkada (situacao oposta):
-#   se score_texto_norm alto (>= LIMIAR_TEXTO) e pagerank_norm baixo
-#   (< LIMIAR_PAGERANK), a pagina recebe um bonus de 15% no score final,
-#   pois o conteudo e bom mas a estrutura de links ainda nao "premiou" a
-#   pagina (problema comum em paginas novas ou pouco divulgadas).
-
 LIMIAR_REPETICAO = 0.25
 LIMIAR_AUTHORITY = 0.30
 LIMIAR_TEXTO = 0.50
@@ -246,14 +192,12 @@ LIMIAR_PAGERANK = 0.30
 PENALIDADE_SPAM = 0.70
 BONUS_POUCO_LINKADA = 0.15
 
-
 def calcular_taxa_repeticao(texto):
     palavras = texto.lower().split()
     if not palavras:
         return 0.0
     freq_max = max(palavras.count(p) for p in set(palavras))
     return freq_max / len(palavras)
-
 
 df_repeticao = pd.DataFrame({
     "id": [d["id"] for d in docs],
@@ -263,17 +207,11 @@ df_repeticao = pd.DataFrame({
 print("\n6) taxa de repeticao de palavras por pagina (deteccao de keyword stuffing)")
 print(df_repeticao.round(4).to_string(index=False))
 
-
 def normalizar_coluna(df, coluna):
     maior_valor = df[coluna].max()
     if maior_valor == 0:
         return 0
     return df[coluna] / maior_valor
-
-
-# ---------------------------------------------------------------------------
-# 7) LOOP POR CONSULTA: ranking textual -> ranking combinado -> melhoria -> precision@3
-# ---------------------------------------------------------------------------
 
 textos = [doc["texto"] for doc in docs]
 vectorizer = TfidfVectorizer(lowercase=True)
@@ -289,7 +227,6 @@ for idx_consulta, consulta_info in enumerate(consultas, start=1):
     print(f"CONSULTA {idx_consulta}: '{consulta}'")
     print("=" * 80)
 
-    # --- ranking textual (tf-idf + cosseno) ---
     q = vectorizer.transform([consulta])
     scores_texto = cosine_similarity(q, X).flatten()
 
@@ -305,7 +242,6 @@ for idx_consulta, consulta_info in enumerate(consultas, start=1):
     print(ranking_texto[["posicao_texto", "id", "titulo", "score_texto", "relevante"]]
           .round(6).to_string(index=False))
 
-    # --- combinacao normalizada (texto + pagerank + authority) ---
     df_rank = ranking_texto[["id", "titulo", "score_texto"]].merge(df_pr[["id", "pagerank"]], on="id")
     df_rank = df_rank.merge(df_hits[["id", "hub", "authority"]], on="id")
     df_rank = df_rank.merge(df_repeticao, on="id")
@@ -330,12 +266,10 @@ for idx_consulta, consulta_info in enumerate(consultas, start=1):
                           "authority_norm", "score_final", "relevante"]]
           .round(6).to_string(index=False))
 
-    # --- regra 1: anti-spam automatico ---
     df_rank["spam_suspeito"] = (
         (df_rank["taxa_repeticao"] > LIMIAR_REPETICAO) & (df_rank["authority_norm"] < LIMIAR_AUTHORITY)
     ).astype(int)
 
-    # --- regra 2: bonus para boa-mas-pouco-linkada ---
     df_rank["pouco_linkada_relevante"] = (
         (df_rank["score_texto_norm"] >= LIMIAR_TEXTO) & (df_rank["pagerank_norm"] < LIMIAR_PAGERANK)
     ).astype(int)
@@ -353,7 +287,6 @@ for idx_consulta, consulta_info in enumerate(consultas, start=1):
                            "pouco_linkada_relevante", "score_final_melhorado", "relevante"]]
           .round(6).to_string(index=False))
 
-    # --- comparacao antes/depois ---
     comparacao = ranking_antes[["id", "titulo", "posicao_antes"]].merge(
         ranking_depois[["id", "posicao_depois", "spam_suspeito", "pouco_linkada_relevante"]], on="id")
     comparacao["mudanca"] = comparacao["posicao_antes"] - comparacao["posicao_depois"]
@@ -362,7 +295,6 @@ for idx_consulta, consulta_info in enumerate(consultas, start=1):
     print(f"\n[{idx_consulta}.4] comparacao de posicoes antes/depois")
     print(comparacao.to_string(index=False))
 
-    # --- precision@3 ---
     def precision_3(tabela, coluna_id="id"):
         top3 = tabela.head(3)[coluna_id].tolist()
         acertos = sum(p in relevantes for p in top3)
@@ -393,10 +325,6 @@ print("=" * 80)
 df_resumo = pd.DataFrame(resumo_consultas)
 print(df_resumo.round(4).to_string(index=False))
 
-
-# ---------------------------------------------------------------------------
-# 8) EXPORTACAO DOS RESULTADOS PARA JSON (usado na montagem do relatorio)
-# ---------------------------------------------------------------------------
 import json
 
 export = {
@@ -410,7 +338,6 @@ export = {
     "consultas": [],
 }
 
-# recalcula por consulta para exportar de forma organizada (mesma logica do loop acima)
 for idx_consulta, consulta_info in enumerate(consultas, start=1):
     consulta = consulta_info["texto"]
     relevantes = consulta_info["relevantes"]

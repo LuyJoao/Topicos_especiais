@@ -312,31 +312,31 @@
       "posicao_authority": 3,
       "id": "C",
       "titulo": "Robotica Educacional",
-      "authority": 0.23988598877591216
+      "authority": 0.2398859887759121
     },
     {
       "posicao_authority": 4,
       "id": "D",
       "titulo": "Proteses e Exoesqueletos Roboticos",
-      "authority": 0.15498622809539406
+      "authority": 0.15498622809539414
     },
     {
       "posicao_authority": 5,
       "id": "H",
       "titulo": "Robos Moveis Autonomos",
-      "authority": 0.05433416214879876
+      "authority": 0.05433416214879879
     },
     {
       "posicao_authority": 6,
       "id": "E",
       "titulo": "Sensores e Atuadores para Robos",
-      "authority": 0.04318897721900243
+      "authority": 0.043188977219002375
     },
     {
       "posicao_authority": 7,
       "id": "F",
       "titulo": "Drones e VANTs",
-      "authority": 0.009429564237145046
+      "authority": 0.00942956423714503
     },
     {
       "posicao_authority": 8,
@@ -368,13 +368,13 @@
       "posicao_hub": 1,
       "id": "A",
       "titulo": "Portal de Robotica",
-      "hub": 0.30434743259447705
+      "hub": 0.3043474325944771
     },
     {
       "posicao_hub": 2,
       "id": "K",
       "titulo": "Pagina Spam de Robotica",
-      "hub": 0.16671819495534307
+      "hub": 0.16671819495534304
     },
     {
       "posicao_hub": 3,
@@ -386,7 +386,7 @@
       "posicao_hub": 4,
       "id": "D",
       "titulo": "Proteses e Exoesqueletos Roboticos",
-      "hub": 0.09952912086738036
+      "hub": 0.09952912086738033
     },
     {
       "posicao_hub": 5,
@@ -404,13 +404,13 @@
       "posicao_hub": 7,
       "id": "I",
       "titulo": "Competicoes de Robotica",
-      "hub": 0.08175231602407747
+      "hub": 0.08175231602407744
     },
     {
       "posicao_hub": 8,
       "id": "E",
       "titulo": "Sensores e Atuadores para Robos",
-      "hub": 0.052818770964028476
+      "hub": 0.0528187709640285
     },
     {
       "posicao_hub": 9,
@@ -590,8 +590,8 @@
           "titulo": "Robotica Educacional",
           "score_texto_norm": 0.19732896747456877,
           "pagerank_norm": 0.4412319526832596,
-          "authority_norm": 0.9621781949694441,
-          "score_final": 0.3730320979009728,
+          "authority_norm": 0.9621781949694439,
+          "score_final": 0.37303209790097275,
           "relevante": false
         },
         {
@@ -600,7 +600,7 @@
           "titulo": "Robos Moveis Autonomos",
           "score_texto_norm": 0.33328472815882565,
           "pagerank_norm": 0.552563148030302,
-          "authority_norm": 0.21793330376766812,
+          "authority_norm": 0.21793330376766823,
           "score_final": 0.3708016194680211,
           "relevante": false
         },
@@ -630,8 +630,8 @@
           "titulo": "Proteses e Exoesqueletos Roboticos",
           "score_texto_norm": 0.10733645117471827,
           "pagerank_norm": 0.1589411599961009,
-          "authority_norm": 0.6216468496342749,
-          "score_final": 0.19738418814899739,
+          "authority_norm": 0.6216468496342752,
+          "score_final": 0.19738418814899744,
           "relevante": false
         },
         {
@@ -640,8 +640,8 @@
           "titulo": "Sensores e Atuadores para Robos",
           "score_texto_norm": 0.23520499515518004,
           "pagerank_norm": 0.11677358860926507,
-          "authority_norm": 0.17323017636505222,
-          "score_final": 0.1963009207001821,
+          "authority_norm": 0.173230176365052,
+          "score_final": 0.19630092070018207,
           "relevante": false
         },
         {
@@ -650,8 +650,8 @@
           "titulo": "Drones e VANTs",
           "score_texto_norm": 0.06967895860290738,
           "pagerank_norm": 0.47422562584706773,
-          "authority_norm": 0.03782180503055579,
-          "score_final": 0.16603705237809474,
+          "authority_norm": 0.037821805030555725,
+          "score_final": 0.1660370523780947,
           "relevante": false
         },
         {
@@ -700,10 +700,10 @@
           "posicao_depois": 3,
           "id": "C",
           "titulo": "Robotica Educacional",
-          "score_final": 0.3730320979009728,
+          "score_final": 0.37303209790097275,
           "spam_suspeito": 0,
           "pouco_linkada_relevante": 0,
-          "score_final_melhorado": 0.3730320979009728,
+          "score_final_melhorado": 0.37303209790097275,
           "relevante": false
         },
         {
@@ -740,30 +740,30 @@
           "posicao_depois": 7,
           "id": "D",
           "titulo": "Proteses e Exoesqueletos Roboticos",
-          "score_final": 0.19738418814899739,
+          "score_final": 0.19738418814899744,
           "spam_suspeito": 0,
           "pouco_linkada_relevante": 0,
-          "score_final_melhorado": 0.19738418814899739,
+          "score_final_melhorado": 0.19738418814899744,
           "relevante": false
         },
         {
           "posicao_depois": 8,
           "id": "E",
           "titulo": "Sensores e Atuadores para Robos",
-          "score_final": 0.1963009207001821,
+          "score_final": 0.19630092070018207,
           "spam_suspeito": 0,
           "pouco_linkada_relevante": 0,
-          "score_final_melhorado": 0.1963009207001821,
+          "score_final_melhorado": 0.19630092070018207,
           "relevante": false
         },
         {
           "posicao_depois": 9,
           "id": "F",
           "titulo": "Drones e VANTs",
-          "score_final": 0.16603705237809474,
+          "score_final": 0.1660370523780947,
           "spam_suspeito": 0,
           "pouco_linkada_relevante": 0,
-          "score_final_melhorado": 0.16603705237809474,
+          "score_final_melhorado": 0.1660370523780947,
           "relevante": false
         },
         {
@@ -1001,7 +1001,7 @@
           "titulo": "Sensores e Atuadores para Robos",
           "score_texto_norm": 1.0,
           "pagerank_norm": 0.11677358860926507,
-          "authority_norm": 0.17323017636505222,
+          "authority_norm": 0.173230176365052,
           "score_final": 0.655177923607074,
           "relevante": true
         },
@@ -1011,8 +1011,8 @@
           "titulo": "Robotica Educacional",
           "score_texto_norm": 0.4489685330755274,
           "pagerank_norm": 0.4412319526832596,
-          "authority_norm": 0.9621781949694441,
-          "score_final": 0.524015837261548,
+          "authority_norm": 0.9621781949694439,
+          "score_final": 0.5240158372615479,
           "relevante": false
         },
         {
@@ -1031,7 +1031,7 @@
           "titulo": "Robos Moveis Autonomos",
           "score_texto_norm": 0.45972285053003703,
           "pagerank_norm": 0.552563148030302,
-          "authority_norm": 0.21793330376766812,
+          "authority_norm": 0.21793330376766823,
           "score_final": 0.446664492890748,
           "relevante": false
         },
@@ -1041,8 +1041,8 @@
           "titulo": "Proteses e Exoesqueletos Roboticos",
           "score_texto_norm": 0.5131633790688683,
           "pagerank_norm": 0.1589411599961009,
-          "authority_norm": 0.6216468496342749,
-          "score_final": 0.44088034488548744,
+          "authority_norm": 0.6216468496342752,
+          "score_final": 0.4408803448854875,
           "relevante": true
         },
         {
@@ -1071,8 +1071,8 @@
           "titulo": "Drones e VANTs",
           "score_texto_norm": 0.11354175341607173,
           "pagerank_norm": 0.47422562584706773,
-          "authority_norm": 0.03782180503055579,
-          "score_final": 0.19235472926599334,
+          "authority_norm": 0.037821805030555725,
+          "score_final": 0.1923547292659933,
           "relevante": false
         },
         {
@@ -1121,17 +1121,17 @@
           "posicao_depois": 2,
           "id": "C",
           "titulo": "Robotica Educacional",
-          "score_final": 0.524015837261548,
+          "score_final": 0.5240158372615479,
           "spam_suspeito": 0,
           "pouco_linkada_relevante": 0,
-          "score_final_melhorado": 0.524015837261548,
+          "score_final_melhorado": 0.5240158372615479,
           "relevante": false
         },
         {
           "posicao_depois": 3,
           "id": "D",
           "titulo": "Proteses e Exoesqueletos Roboticos",
-          "score_final": 0.44088034488548744,
+          "score_final": 0.4408803448854875,
           "spam_suspeito": 0,
           "pouco_linkada_relevante": 1,
           "score_final_melhorado": 0.5070123966183105,
@@ -1181,10 +1181,10 @@
           "posicao_depois": 8,
           "id": "F",
           "titulo": "Drones e VANTs",
-          "score_final": 0.19235472926599334,
+          "score_final": 0.1923547292659933,
           "spam_suspeito": 0,
           "pouco_linkada_relevante": 0,
-          "score_final_melhorado": 0.19235472926599334,
+          "score_final_melhorado": 0.1923547292659933,
           "relevante": false
         },
         {
